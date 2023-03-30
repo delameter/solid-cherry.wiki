@@ -13,30 +13,30 @@
 Main palette |nbsp|   |main-json| |main-yaml| 
 ============================================
 
-.. |l_cherry_1| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Cherry%201&color=231515&style=for-the-badge"> 231515&nbsp;</code>`
-.. |l_cherry_2| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Cherry%202&color=2c1d1f&style=for-the-badge"> 2c1d1f&nbsp;</code>`
-.. |l_cherry_3| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Cherry%203&color=3d1c1f&style=for-the-badge"> 3d1c1f&nbsp;</code>`
-.. |l_cherry_4| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Cherry%204&color=4c2526&style=for-the-badge"> 4c2526&nbsp;</code>`
-.. |l_cherry_5| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Cherry%205&color=6e2a2c&style=for-the-badge"> 6e2a2c&nbsp;</code>`
-.. |l_cherry_6| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Cherry%206&color=9f3334&style=for-the-badge"> 9f3334&nbsp;</code>`
-.. |l_cherry_7| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Cherry%207&color=b73838&style=for-the-badge"> b73838&nbsp;</code>`
-.. |l_cherry_8| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Cherry%208&color=e83840&style=for-the-badge"> e83840&nbsp;</code>`
-.. |l_solid_1| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Solid%201&color=010102&style=for-the-badge"> 010102&nbsp;</code>`
-.. |l_solid_2| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Solid%202&color=060709&style=for-the-badge"> 060709&nbsp;</code>`
-.. |l_solid_3| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Solid%203&color=0f1011&style=for-the-badge"> 0f1011&nbsp;</code>`
-.. |l_solid_4| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Solid%204&color=131518&style=for-the-badge"> 131518&nbsp;</code>`
-.. |l_solid_5| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Solid%205&color=212325&style=for-the-badge"> 212325&nbsp;</code>`
-.. |l_solid_6| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Solid%206&color=292a2b&style=for-the-badge"> 292a2b&nbsp;</code>`
-.. |l_solid_7| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Solid%207&color=2f3132&style=for-the-badge"> 2f3132&nbsp;</code>`
-.. |l_solid_8| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Solid%208&color=313233&style=for-the-badge"> 313233&nbsp;</code>`
-.. |l_label_1| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Label%201&color=4d4e4e&style=for-the-badge"> 4d4e4e&nbsp;</code>`
-.. |l_label_2| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Label%202&color=636265&style=for-the-badge"> 636265&nbsp;</code>`
-.. |l_label_3| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Label%203&color=7e8185&style=for-the-badge"> 7e8185&nbsp;</code>`
-.. |l_label_4| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Label%204&color=abb2bf&style=for-the-badge"> abb2bf&nbsp;</code>`
-.. |l_label_5| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Label%205&color=cfd2d5&style=for-the-badge"> cfd2d5&nbsp;</code>`
-.. |l_label_6| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Label%206&color=d7dae0&style=for-the-badge"> d7dae0&nbsp;</code>`
-.. |l_label_7| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Label%207&color=eef3ff&style=for-the-badge"> eef3ff&nbsp;</code>`
-.. |l_label_8| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=Label%208&color=fdfdfd&style=for-the-badge"> fdfdfd&nbsp;</code>`
+.. |l_cherry_1| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=%F0%9F%8D%921&color=231515&style=for-the-badge"> 231515&nbsp;</code>`
+.. |l_cherry_2| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=%F0%9F%8D%922&color=2c1d1f&style=for-the-badge"> 2c1d1f&nbsp;</code>`
+.. |l_cherry_3| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=%F0%9F%8D%923&color=3d1c1f&style=for-the-badge"> 3d1c1f&nbsp;</code>`
+.. |l_cherry_4| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=%F0%9F%8D%924&color=4c2526&style=for-the-badge"> 4c2526&nbsp;</code>`
+.. |l_cherry_5| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=%F0%9F%8D%925&color=6e2a2c&style=for-the-badge"> 6e2a2c&nbsp;</code>`
+.. |l_cherry_6| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=%F0%9F%8D%926&color=9f3334&style=for-the-badge"> 9f3334&nbsp;</code>`
+.. |l_cherry_7| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=%F0%9F%8D%927&color=b73838&style=for-the-badge"> b73838&nbsp;</code>`
+.. |l_cherry_8| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=%F0%9F%8D%928&color=e83840&style=for-the-badge"> e83840&nbsp;</code>`
+.. |l_solid_1| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=S1&color=010102&style=for-the-badge"> 010102&nbsp;</code>`
+.. |l_solid_2| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=S2&color=060709&style=for-the-badge"> 060709&nbsp;</code>`
+.. |l_solid_3| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=S3&color=0f1011&style=for-the-badge"> 0f1011&nbsp;</code>`
+.. |l_solid_4| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=S4&color=131518&style=for-the-badge"> 131518&nbsp;</code>`
+.. |l_solid_5| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=S5&color=212325&style=for-the-badge"> 212325&nbsp;</code>`
+.. |l_solid_6| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=S6&color=292a2b&style=for-the-badge"> 292a2b&nbsp;</code>`
+.. |l_solid_7| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=S7&color=2f3132&style=for-the-badge"> 2f3132&nbsp;</code>`
+.. |l_solid_8| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=S8&color=313233&style=for-the-badge"> 313233&nbsp;</code>`
+.. |l_label_1| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=L1&color=4d4e4e&style=for-the-badge"> 4d4e4e&nbsp;</code>`
+.. |l_label_2| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=L2&color=636265&style=for-the-badge"> 636265&nbsp;</code>`
+.. |l_label_3| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=L3&color=7e8185&style=for-the-badge"> 7e8185&nbsp;</code>`
+.. |l_label_4| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=L4&color=abb2bf&style=for-the-badge"> abb2bf&nbsp;</code>`
+.. |l_label_5| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=L5&color=cfd2d5&style=for-the-badge"> cfd2d5&nbsp;</code>`
+.. |l_label_6| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=L6&color=d7dae0&style=for-the-badge"> d7dae0&nbsp;</code>`
+.. |l_label_7| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=L7&color=eef3ff&style=for-the-badge"> eef3ff&nbsp;</code>`
+.. |l_label_8| replace:: `<code><img src="https://img.shields.io/static/v1?label=+&message=L8&color=fdfdfd&style=for-the-badge"> fdfdfd&nbsp;</code>`
 
 
 +----------------+---------------+---------------+
