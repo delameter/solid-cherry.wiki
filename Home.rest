@@ -40,14 +40,14 @@ Main palette |nbsp|   |main-json| |main-yaml|
 
 
 +----------------+---------------+---------------+
-| | |l_cherry_1| | | |l_solid_1| | | |l_label_1| |
-| | |l_cherry_2| | | |l_solid_2| | | |l_label_2| |
-| | |l_cherry_3| | | |l_solid_3| | | |l_label_3| |
-| | |l_cherry_4| | | |l_solid_4| | | |l_label_4| |
-| | |l_cherry_5| | | |l_solid_5| | | |l_label_5| |
-| | |l_cherry_6| | | |l_solid_6| | | |l_label_6| |
-| | |l_cherry_7| | | |l_solid_7| | | |l_label_7| |
-| | |l_cherry_8| | | |l_solid_8| | | |l_label_8| |
+|  |l_cherry_1|  |   |l_solid_1| |   |l_label_1| |
+|  |l_cherry_2|  |   |l_solid_2| |   |l_label_2| |
+|  |l_cherry_3|  |   |l_solid_3| |   |l_label_3| |
+|  |l_cherry_4|  |   |l_solid_4| |   |l_label_4| |
+|  |l_cherry_5|  |   |l_solid_5| |   |l_label_5| |
+|  |l_cherry_6|  |   |l_solid_6| |   |l_label_6| |
+|  |l_cherry_7|  |   |l_solid_7| |   |l_label_7| |
+|  |l_cherry_8|  |   |l_solid_8| |   |l_label_8| |
 +----------------+---------------+---------------+
 
 
