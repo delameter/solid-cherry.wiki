@@ -10,6 +10,7 @@
 .. |main-yaml| replace:: `<sup>· <a href="/delameter/solid-cherry/blob/master/palette.yml">yaml</a></sup>`
 
 Main palette |nbsp|   |main-json| |main-yaml| 
+=================================================
 
 .. |l_cherry_1| replace:: `<code><img src="https://raster.shields.io/static/v1?label=%F0%9F%8D%921&message=CHERRY+1&color=231515&style=for-the-badge"> 231515&nbsp;</code>`
 .. |l_cherry_2| replace:: `<code><img src="https://raster.shields.io/static/v1?label=%F0%9F%8D%922&message=CHERRY+2&color=2c1d1f&style=for-the-badge"> 2c1d1f&nbsp;</code>`
