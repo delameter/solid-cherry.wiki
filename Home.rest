@@ -5,11 +5,13 @@
 .. default-role::
     color
 
+.. |nbsp| replace:: `&nbsp;`
 
-Theme
-=================
+.. |theme-json| replace:: `<sup><a href="/delameter/solid-cherry/blob/master/src/Solid_Cherry.theme.json">json</a></sup>`
 
-`[JSON] </delameter/solid-cherry/blob/master/src/Solid_Cherry.theme.json>`_
+Theme |nbsp| |theme-json|
+===========================
+
 
 .. |--| replace:: \-
 .. |cherry_1| replace:: `<img src="https://raster.shields.io/static/v1?label=%F0%9F%8D%92%201&message=231515&color=231515&labelColor=404040&style=flat-square">`
@@ -76,10 +78,13 @@ link hpver         |cherry_6|       |--|       |--|          |--|
 ================== ================ ========== ============= ============
 
 
-Editor scheme
-=================
 
-`[XML] </delameter/solid-cherry/blob/master/src/Solid_Cherry.iml>`_
+
+.. |editor-xml| replace:: `<sup><a href="/delameter/solid-cherry/blob/master/src/Solid_Cherry.iml>">xml</a></sup>`
+
+Editor scheme |nbsp| |editor-xml|
+==========================================
+
 
 ..  |readonly_bg| replace:: `<img src="https://img.shields.io/static/v1?label=[%E2%80%A6]&message=1f1b18&color=1f1b18&labelColor=404040&style=flat-square">`
 ..  |select_bg|   replace:: `<img src="https://img.shields.io/static/v1?label=[%E2%80%A6]&message=176081&color=176081&labelColor=404040&style=flat-square">`
