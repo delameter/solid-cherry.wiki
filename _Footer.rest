@@ -1,2 +1,5 @@
-.. image:: https://user-images.githubusercontent.com/50381946/229010270-cd9670cb-da9c-48fb-a3af-120285f02554.png
+.. raw:: html
 
+    <p align=center>
+         <img src="https://user-images.githubusercontent.com/50381946/229010924-9c12882b-bb85-4c5b-8f04-7b90e827d02f.png">
+    </p>
